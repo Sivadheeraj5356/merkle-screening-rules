@@ -1,0 +1,6 @@
+{"tx_id":"tx-001","from":"0xalice","to":"0xbob","usd_value":12500,"sender_age_minutes":900}
+{"tx_id":"tx-002","from":"0xcarol","to":"0xdave","usd_value":9500,"sender_age_minutes":400}
+{"tx_id":"tx-003","from":"0xcarol","to":"0xerin","usd_value":9600,"sender_age_minutes":400}
+{"tx_id":"tx-004","from":"0xcarol","to":"0xfrank","usd_value":9400,"sender_age_minutes":400}
+{"tx_id":"tx-005","from":"0xgrace","to":"0xsanctioned000000000000000000000000000000","usd_value":300,"sender_age_minutes":120}
+{"tx_id":"tx-006","from":"0xheidi","to":"0xivan","usd_value":800,"sender_age_minutes":4}
